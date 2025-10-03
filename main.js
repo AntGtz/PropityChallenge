@@ -1,4 +1,4 @@
-import { validarTransacciones } from "./services.js";
+import { validarTransacciones } from "./servicios.js";
 
 // Ejemplo de uso
 const transaccionesPendientes = [
