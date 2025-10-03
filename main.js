@@ -17,5 +17,5 @@ const transaccionesPendientes2 = [
     { id: 5, monto: 800, moneda: "MXN", fecha: "2024-09-14" }
 ];
 
-const transaccionesValidadas = validarTransacciones(transaccionesPendientes2);
+const transaccionesValidadas = validarTransacciones(transaccionesPendientes);
 console.log(transaccionesValidadas);

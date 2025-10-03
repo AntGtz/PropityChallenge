@@ -1,10 +1,6 @@
 // importaciones de validaciones
 import { validarReglasDeNegocio, esValidoArregloTransacciones } from "./validaciones.js";
 
-// DEFINICIÓN DE CONSTANTES
-const MONEDAS_ACEPTADAS = ["USD", "EUR"];
-const LIMITE_MONTO_USD = 2000;
-
 
 export function validarTransacciones(transaccionesPendientes){
 

@@ -1,4 +1,6 @@
-
+// DEFINICIÓN DE CONSTANTES
+const MONEDAS_ACEPTADAS = ["USD", "EUR"];
+const LIMITE_MONTO_USD = 2000;
 
 // Función que contiene las reglas de negocio para validar una transacción individual.
 export function validarReglasDeNegocio(transaccion){
